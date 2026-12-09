@@ -58,7 +58,7 @@ int main(int argc, char* argv[]) {
         city_dir + "road_probabilities.json",
         city_dir + "traffic_probabilities.json",
         city_dir + "observed_traffic.csv",
-        city_dir + "road_reports.csv"
+        city_dir + "road_reports.csv",
     );
 
     // 2. Load the generated incident stream for this specific scenario day
@@ -82,8 +82,6 @@ int main(int argc, char* argv[]) {
 
         evaluator.update_city_traffic_states(city, current_time);
         emulator.run_tick(current_time);
-        std::cout << "t=" << current_time
-          << " end=" << emulator.check_end_conditions() << std::endl;
         ++t;
     }
 

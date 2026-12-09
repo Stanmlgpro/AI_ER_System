@@ -2,6 +2,25 @@
 #include <fstream>
 #include <sstream>
 #include <stdexcept>
+#include <string>
+#include <vector>
+#include <iostream>
+
+std::vector<std::string> split_capabilities(const std::string& raw) {
+    std::vector<std::string> caps;
+    if (raw.empty()) {
+        return caps;
+    }
+
+    std::stringstream cap_stream(raw);
+    std::string item;
+    while (std::getline(cap_stream, item, ';')) {
+        if (!item.empty()) {
+            caps.push_back(item);
+        }
+    }
+    return caps;
+}
 
 std::vector<Incident> load_incidents(const std::string& filepath) {
     std::ifstream file(filepath);
@@ -23,6 +42,7 @@ std::vector<Incident> load_incidents(const std::string& filepath) {
 
         std::stringstream ss(line);
         std::string segment;
+        std::string cap_segment;
         Incident inc;
 
         // Parse CSV fields in order: incident_id, location, priority, deadline, required_capability, timestamp, time_required
@@ -44,8 +64,9 @@ std::vector<Incident> load_incidents(const std::string& filepath) {
                 inc.deadline = std::stod(segment);
             }
 
-            if (std::getline(ss, inc.required_capability, ',') &&
+            if (std::getline(ss, cap_segment, ',') &&
                 std::getline(ss, segment, ',')) {
+                inc.required_capabilities = split_capabilities(cap_segment);
                 inc.timestamp = std::stoi(segment);
 
                 if (std::getline(ss, segment, ',')) {
@@ -55,6 +76,5 @@ std::vector<Incident> load_incidents(const std::string& filepath) {
             }
         }
     }
-
     return incidents;
 }

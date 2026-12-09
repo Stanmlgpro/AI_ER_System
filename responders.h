@@ -12,6 +12,10 @@ struct Responder {
     std::vector<std::string> capabilities;
     AvailabilityStatus availability;
     double time_until_available;
+
+    void move_to(const std::string& new_location) {
+        start_location = new_location;
+    }
 };
 
 std::vector<Responder> load_responders(const std::string& filepath);

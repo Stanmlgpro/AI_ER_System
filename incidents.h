@@ -10,7 +10,7 @@ struct Incident {
     std::string location;
     IncidentPriorityLevel priority;
     double deadline;
-    std::string required_capability;
+    std::vector<std::string> required_capabilities;
     int timestamp;
     double time_required;
 };
