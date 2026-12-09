@@ -169,11 +169,6 @@ void Responder::move_to(const std::string& new_location) {
     start_location = new_location;
 }
 
-void Responder::update_location(int current_time, const CityGraph& city, bool use_dl) {
-    if (use_dl) {
-        // Placeholder for DL-based movement logic
-        // For now, we can assume the responder moves to a new location based on some DL model
-        // This is a stub and should be replaced with actual DL inference logic
-        // Example: start_location = dl_model.predict_next_location(responder_id, current_time);
-    }
+void Responder::update_location(int current_time, const CityGraph& city) {
+    // DL implementation placeholder: In a real scenario, this would use a trained model to predict the best location.
 }

@@ -21,8 +21,10 @@ int get_priority_weight(IncidentPriorityLevel priority) {
 void Emulator::run_tick(int current_time) {
     std::cout << "Running tick at time: " << current_time << std::endl;
     // 0. Move responders to new locations based on DL
-    for (auto& responder : responders) {
-        responder.update_location(current_time, *city, use_dl);
+    if (use_dl) {
+        for (auto& responder : responders) {
+            responder.update_location(current_time, *city);
+        }
     }
     // 1. Move incidents whose timestamp has arrived into unresolved_incidents ONCE
     for (auto it = incidents.begin(); it != incidents.end(); ) {
