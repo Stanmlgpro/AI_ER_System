@@ -27,7 +27,8 @@ enum class RoadStateSources {
 
 enum class AvailabilityStatus {
     AVAILABLE,
-    BUSY
+    BUSY,
+    OFF_DUTY
 };
 
 enum class IncidentPriorityLevel {

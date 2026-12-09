@@ -49,7 +49,7 @@ int main(int argc, char* argv[]) {
 
     // 1. Load fixed city, responder, and road-model data from the shared directory
     CityGraph city = load_city_graph(city_dir + "city_graph.json");
-    std::vector<Responder> responders = load_responders(city_dir + "responders.csv");
+    std::vector<Responder> responders = load_responders(city_dir + "responders.csv", city_dir + "shifts.csv");
     // If your loader/emulator reads shifts separately:
     // auto shifts = load_shifts(city_dir + "shifts.csv");
 
@@ -58,7 +58,7 @@ int main(int argc, char* argv[]) {
         city_dir + "road_probabilities.json",
         city_dir + "traffic_probabilities.json",
         city_dir + "observed_traffic.csv",
-        city_dir + "road_reports.csv",
+        city_dir + "road_reports.csv"
     );
 
     // 2. Load the generated incident stream for this specific scenario day

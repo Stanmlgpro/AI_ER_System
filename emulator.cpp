@@ -20,6 +20,10 @@ int get_priority_weight(IncidentPriorityLevel priority) {
 
 void Emulator::run_tick(int current_time) {
     std::cout << "Running tick at time: " << current_time << std::endl;
+    // 0. Move responders to new locations based on DL
+    for (auto& responder : responders) {
+        responder.update_location(current_time, *city, use_dl);
+    }
     // 1. Move incidents whose timestamp has arrived into unresolved_incidents ONCE
     for (auto it = incidents.begin(); it != incidents.end(); ) {
         if (it->timestamp <= current_time) {
@@ -40,16 +44,9 @@ void Emulator::run_tick(int current_time) {
     return weight_a < weight_b; // Tie-breaker: Higher priority (lower weight) goes first
     });
 
-    // 3. Decrement busy responders
+    // 3. Decrement busy responders and make them available/ unavailable based on their shift times
     for (auto& responder : responders) {
-        if (responder.availability == AvailabilityStatus::BUSY) {
-            if (responder.time_until_available > 0) {
-                responder.time_until_available -= 1;
-                if (responder.time_until_available <= 0) {
-                    responder.availability = AvailabilityStatus::AVAILABLE;
-                }
-            }
-        }
+        responder.update_availability(current_time); // Decrement by 1 tick
     }
 
     // 4. Build available_now list for this tick
@@ -188,6 +185,9 @@ bool Emulator::find_responder_for_incident(Incident& incident, std::vector<Respo
             if (!route.valid) {
                 continue;
             }
+            if (!(resp.able_to_respond(route.travel_time, incident.time_required, current_time))) {
+                continue;
+            }
 
             if (route.travel_time < best_time) {
                 best_time = route.travel_time;
@@ -254,19 +254,26 @@ bool Emulator::find_responder_for_incident(Incident& incident, std::vector<Respo
 }
 
 bool Emulator::check_end_conditions() const {
-    bool all_free = true;
+    bool any_busy = false;
 
     for (const auto& responder : responders) {
-        if (responder.availability != AvailabilityStatus::AVAILABLE) {
-            all_free = false;
+        if (responder.availability == AvailabilityStatus::BUSY) {
+            any_busy = true;
             break;
         }
     }
 
-    // Simulation is done when no future incidents are left, no unresolved incidents remain, and all responders are free
-    if (all_free && incidents.empty() && unresolved_incidents.empty()) {
+    bool all_done_working = !any_busy;
+
+    if (all_done_working && incidents.empty() && unresolved_incidents.empty()) {
         return true;
     }
+
+    std::cout << "End conditions not met: "
+              << "All responders done: " << all_done_working
+              << ", Future incidents left: " << incidents.size()
+              << ", Unresolved incidents left: " << unresolved_incidents.size()
+              << std::endl;
 
     return false;
 }
