@@ -177,4 +177,8 @@ bool Emulator::check_end_conditions() const {
     return false;
 }
 
+void Emulator::set_use_dl(bool use_dl_) { 
+    use_dl = use_dl_; 
+}
+
 Emulator::~Emulator() = default;
