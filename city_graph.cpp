@@ -20,7 +20,7 @@ CityGraph load_city_graph(const std::string& filepath) {
     }
 
     json j;
-    file >> j;
+    file >> j;d
 
     CityGraph graph;
 
