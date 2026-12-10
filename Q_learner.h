@@ -21,9 +21,9 @@ public:
     Q_learner() = default;
     Q_learner(
         std::vector<std::string> candidate_nodes,
-        double alpha = 0.01,
+        double alpha = 0.005,
         double gamma = 0.9,
-        double epsilon = 0.2);
+        double epsilon = 0.15);
 
     std::vector<double> features_for(
     const Responder& responder,

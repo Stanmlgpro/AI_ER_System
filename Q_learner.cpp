@@ -208,7 +208,7 @@ std::string Q_learner::choose_action(
         }
     }
 
-    const double move_penalty = (chosen_node != responder.start_location) ? -0.1 : 0.0;
+    const double move_penalty = (chosen_node != responder.start_location) ? -1 : 0.0;
 
     pending.start_location = responder.start_location;
     pending.chosen_location = chosen_node;
@@ -274,6 +274,9 @@ void Q_learner::update(
     for (size_t i = 0; i < n; ++i) {
         weights_[i] += alpha_ * diff * pending.features[i];
         std::cout << "Updated weight[" << i << "] to " << weights_[i] << std::endl;
+    }
+    for (double& w : weights_) {
+        w = std::max(0.0, w);
     }
 
     pending.active = false;
