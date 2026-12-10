@@ -21,7 +21,7 @@ public:
     Q_learner() = default;
     Q_learner(
         std::vector<std::string> candidate_nodes,
-        double alpha = 0.2,
+        double alpha = 0.01,
         double gamma = 0.9,
         double epsilon = 0.2);
 
@@ -33,6 +33,9 @@ public:
     std::deque<std::string>& recent_incident_locations) const;
 
     double q_value(const std::vector<double>& features) const;
+
+    bool load_weights(const std::string& path);
+    bool save_weights(const std::string& path) const;
 
     // Chooses a staging node via epsilon-greedy and records the pending (s, a)
     std::string choose_action(
@@ -60,6 +63,8 @@ public:
 
     const std::vector<double>& weights() const { return weights_; }
     const std::vector<std::string>& candidate_nodes() const { return candidate_nodes_; }
+
+    ~Q_learner();
 
 private:
     std::vector<std::string> candidate_nodes_;

@@ -10,6 +10,50 @@
 #include "city_graph.h"
 #include "responders.h"
 
+// Inside Q_learner (assuming weights_ is std::vector<double> of size 4)
+#include <fstream>
+#include <iostream>
+
+bool Q_learner::save_weights(const std::string& path) const {
+    std::ofstream out(path, std::ios::out | std::ios::trunc);
+    if (!out.is_open()) {
+        std::cerr << "Failed to open weights file for writing: " << path << '\n';
+        return false;
+    }
+
+    for (std::size_t i = 0; i < weights_.size(); ++i) {
+        if (i > 0) {
+            out << ' ';
+        }
+        out << weights_[i];
+    }
+    out << '\n';
+    return out.good();
+}
+
+bool Q_learner::load_weights(const std::string& path) {
+    std::ifstream in(path);
+    if (!in.is_open()) {
+        return false; // Normal on first run before a weights file exists
+    }
+
+    std::vector<double> loaded;
+    double value = 0.0;
+    while (in >> value) {
+        loaded.push_back(value);
+    }
+
+    if (loaded.size() != weights_.size()) {
+        std::cerr << "Weight count mismatch in " << path
+                  << " (expected " << weights_.size()
+                  << ", got " << loaded.size() << ")\n";
+        return false;
+    }
+
+    weights_ = std::move(loaded);
+    return true;
+}
+
 namespace {
 
 double shortest_travel_time(
@@ -49,12 +93,13 @@ Q_learner::Q_learner(
     std::vector<std::string> candidate_nodes,
     double alpha,
     double gamma,
-    double epsilon)
+    double epsilon) 
     : candidate_nodes_(std::move(candidate_nodes)),
       alpha_(alpha),
       gamma_(gamma),
-      epsilon_(epsilon),
-      weights_(4, 0.0) {}
+      epsilon_(epsilon) {
+    load_weights("q_weights.txt");
+}
 
 std::vector<double> Q_learner::features_for(
     const Responder& responder,
@@ -167,7 +212,7 @@ std::string Q_learner::choose_action(
 
     pending.start_location = responder.start_location;
     pending.chosen_location = chosen_node;
-    pending.active = (pending.start_location != pending.chosen_location);
+    pending.active = true;
     pending.features = std::move(chosen_features);
     pending.q_value = best_q;
     pending.reward_acc = move_penalty;
@@ -233,4 +278,11 @@ void Q_learner::update(
 
     pending.active = false;
     pending.reward_acc = 0.0;
+}
+
+Q_learner::~Q_learner() {
+    if (!save_weights("q_weights.txt")) {
+        std::cerr << "Failed to save weights on destruction." << std::endl;
+    }
+    std::cout << "Q_learner weights saved to q_weights.txt" << std::endl;
 }

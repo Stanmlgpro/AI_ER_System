@@ -1,390 +1,428 @@
 incident_id,location,priority,deadline,required_capability,timestamp,time_required
-I1,N109,Low,1734,Life support,12,1161
-I2,N107,Critical,922,First aid,533,587
-I3,N93,Medium,1772,Medical emergency;CPR,644,821
-I4,N92,High,1332,First aid;Rescue,675,1247
-I5,N129,Medium,1253,First aid;Rescue,704,2304
-I6,N105,Medium,2002,Medical emergency,739,1077
-I7,N79,Medium,2290,First aid,845,701
-I8,N78,High,1951,First aid,1099,615
-I9,N15,Medium,2449,First aid,1301,506
-I10,N94,Low,3378,Medical emergency;Rescue,1330,1098
-I11,N128,High,2230,Traffic control;Evacuation,1455,864
-I12,N94,Low,3288,Life support,1482,1406
-I13,N106,High,2201,Medical emergency,1628,781
-I14,N78,Medium,2817,Medical emergency;CPR,1789,1152
-I15,N121,Critical,2438,First aid;Rescue,1839,2003
-I16,N139,High,2416,Medical emergency,1846,694
-I17,N106,High,2807,Medical emergency,1883,774
-I18,N92,Low,3490,Medical emergency;CPR,1941,919
-I19,N124,High,2477,First aid,1982,676
-I20,N76,High,3202,Security;First aid,2161,578
-I21,N76,Medium,3342,Medical emergency,2162,880
-I22,N109,Medium,3494,Life support,2214,1469
-I23,N124,Critical,2562,Medical emergency;Rescue,2219,1123
-I24,N79,Critical,2534,Medical emergency,2293,1077
-I25,N38,Medium,3535,Rescue,2479,1102
-I26,N109,Medium,4011,Life support,2823,1488
-I27,N123,High,3664,First aid,2998,890
-I28,N93,Medium,4772,Medical emergency,3025,929
-I29,N97,High,4032,Law enforcement,3186,831
-I30,N39,Critical,3726,Fire suppression,3300,1597
-I31,N51,High,4039,Rescue;Evacuation,3307,1073
-I32,N6,Critical,4340,Pumping operations;Rescue,3800,1820
-I33,N92,Low,5780,Medical emergency,3815,950
-I34,N80,Medium,5139,Medical emergency;Rescue,4083,1097
-I35,N84,Medium,5203,Traffic control;Evacuation,4180,785
-I36,N125,High,5204,Medical emergency,4194,1161
-I37,N30,High,5067,Traffic control,4236,922
-I38,N110,Medium,5632,Life support,4315,1233
-I39,N137,Low,6512,Medical emergency,4412,956
-I40,N109,Medium,6221,Medical emergency,4471,960
-I41,N122,High,5208,Medical emergency;Rescue,4536,965
-I42,N80,Medium,5873,Medical emergency,4632,1070
-I43,N95,High,5596,Life support,4674,1306
-I44,N92,Critical,6056,Medical emergency,5646,844
-I45,N85,Medium,6689,First aid;Rescue,6088,2047
-I46,N137,Low,8563,Medical emergency,6565,1154
-I47,N137,Low,9283,Medical emergency,6688,742
-I48,N94,Medium,8222,Life support,6742,1163
-I49,N77,Medium,8054,First aid,6957,730
-I50,N106,Medium,8388,Life support,7250,937
-I51,N80,Critical,7710,Medical emergency;CPR,7397,1187
-I52,N92,High,8482,Medical emergency;CPR,7536,972
-I53,H1,High,8238,First aid;Rescue,7589,2041
-I54,F3,Medium,8770,Rescue;Evacuation,7613,1408
-I55,N48,High,8637,First aid;Rescue,7871,1774
-I56,N50,Critical,8346,Medical emergency;CPR,7907,1259
-I57,N28,Critical,8391,Rescue,8132,1183
-I58,N59,High,9094,Pumping operations;Rescue,8194,1336
-I59,N44,Medium,9488,Rescue;Evacuation,8194,1221
-I60,N94,Medium,10018,Rescue,8226,1185
-I61,N147,Medium,9357,Law enforcement,8238,981
-I62,N57,Low,10269,Rescue,8256,842
-I63,N55,Critical,8718,Pumping operations;Rescue,8329,1835
-I64,N18,High,9017,Medical emergency;CPR,8374,760
-I65,N65,Medium,9322,Medical emergency;Rescue,8408,934
-I66,N60,Medium,9734,Rescue;Evacuation,8434,1325
-I67,N12,Critical,9051,Rescue,8544,685
-I68,N15,Medium,10278,Rescue,8593,796
-I69,N18,Medium,9737,Medical emergency;CPR,8639,996
-I70,N143,Medium,10004,Fire suppression;Rescue,8658,1098
-I71,N27,Low,11128,Fire suppression,8658,1226
-I72,N15,Medium,10628,Rescue,8955,1046
-I73,N65,High,9630,First aid;Rescue,8959,1550
-I74,N57,High,9985,Rescue,9001,962
-I75,N97,Medium,10092,Fire suppression,9010,1693
-I76,N60,Critical,9359,Rescue;Evacuation,9020,1055
-I77,P1,Medium,10060,First aid;Rescue,9073,2099
-I78,P1,High,9679,First aid;Rescue,9095,1927
-I79,N57,Medium,10507,Fire suppression,9099,1086
-I80,N20,High,9669,Medical emergency;CPR,9100,898
-I81,N15,Low,11142,Pumping operations;Rescue,9216,1480
-I82,N26,Critical,9716,Rescue;Evacuation,9429,1488
-I83,N87,Medium,10718,Rescue;Evacuation,9443,949
-I84,N72,High,10537,Rescue,9526,747
-I85,N75,High,10957,Rescue;Evacuation,9964,1374
-I86,N138,High,10657,First aid,10026,828
-I87,N146,Medium,11325,Traffic control,10138,774
-I88,N60,Critical,10619,Fire suppression,10235,1510
-I89,N29,High,11262,Rescue;Evacuation,10414,1112
-I90,N11,Critical,11013,Rescue;Evacuation,10483,1364
-I91,N20,High,11525,First aid,10687,797
-I92,N116,Medium,12135,Security,10704,812
-I93,P1,Low,12871,First aid,10714,538
-I94,N29,High,11297,Fire suppression,10736,1480
-I95,N35,High,11331,First aid;Rescue,10757,2017
-I96,N26,Medium,12120,Pumping operations;Rescue,10775,1430
-I97,N30,High,11585,Rescue;Evacuation,10870,1470
-I98,N49,Low,13270,First aid;Rescue,10990,1600
-I99,N61,Medium,12608,Life support,11017,1231
-I100,N128,Critical,11726,Pumping operations;Rescue,11126,1729
-I101,N110,Low,13230,Security,11142,1163
-I102,N102,High,11844,Security,11151,1142
-I103,N131,Medium,12885,Security,11187,709
-I104,N75,Low,13171,Rescue;Evacuation,11239,986
-I105,N27,Medium,12950,Rescue;Evacuation,11257,1148
-I106,N61,Low,13351,First aid,11324,723
-I107,N20,High,12122,First aid,11328,573
-I108,N74,Low,13651,Fire suppression,11340,1118
-I109,N89,Medium,12541,Security,11452,1129
-I110,N57,Medium,12708,Rescue,11462,785
-I111,N2,High,12266,First aid,11480,858
-I112,N70,High,12487,Law enforcement,11505,1151
-I113,N71,High,12071,Fire suppression,11509,1172
-I114,N111,Medium,12153,First aid;Rescue,11561,1679
-I115,F3,Medium,13465,Rescue,11685,903
-I116,N60,High,12395,Pumping operations;Rescue,11789,1537
-I117,N34,Low,14391,Life support,11841,1248
-I118,N3,Critical,12271,First aid;Rescue,11898,1861
-I119,N12,Low,14193,Rescue,11970,789
-I120,N71,Medium,12988,Rescue,11993,707
-I121,N128,Critical,12579,Medical emergency;Rescue,12166,1232
-I122,N117,Medium,13252,First aid,12183,464
-I123,N4,Medium,13900,Life support,12274,1342
-I124,N59,Critical,12777,Rescue;Evacuation,12428,1221
-I125,N20,Critical,13043,First aid;Rescue,12443,1418
-I126,N74,Critical,13099,Pumping operations;Rescue,12567,1726
-I127,N4,High,13463,Medical emergency,12652,1074
-I128,N50,Medium,14665,Medical emergency;CPR,12967,1072
-I129,N49,Medium,14911,Rescue;Evacuation,13450,1150
-I130,N61,Critical,14155,First aid,13724,853
-I131,N13,Medium,14760,Fire suppression,13744,912
-I132,N62,Critical,14100,First aid;Rescue,13791,1706
-I133,N15,Medium,15063,Rescue,13929,1071
-I134,N5,Critical,14225,First aid,13935,410
-I135,N42,High,15019,Rescue,14177,991
-I136,N27,High,15054,Pumping operations;Rescue,14200,1620
-I137,N57,High,14892,Rescue,14301,840
-I138,N58,Medium,15246,Rescue,14307,637
-I139,N29,Medium,15987,Rescue,14675,751
-I140,N71,Medium,16188,Rescue;Evacuation,14759,1093
-I141,N30,Medium,16268,Law enforcement,14796,619
-I142,N98,Low,16964,Medical emergency,14904,1169
-I143,N84,Medium,15936,First aid,14968,392
-I144,F3,Medium,16655,Security,14988,849
-I145,N125,Critical,15749,Traffic control,15208,813
-I146,N129,Medium,16332,First aid,15208,869
-I147,N114,Low,17411,Medical emergency,15348,931
-I148,N123,Medium,16626,Traffic control,15454,634
-I149,N42,Medium,16775,Traffic control,15568,656
-I150,N41,High,16798,Traffic control,15789,909
-I151,N72,Medium,17586,Traffic control,15898,536
-I152,N115,Low,17678,First aid,15960,758
-I153,N18,High,16983,Rescue;Evacuation,16153,1340
-I154,N49,High,16764,Pumping operations;Rescue,16202,1646
-I155,N28,Critical,16539,Security,16268,902
-I156,N80,Medium,17755,First aid,16269,693
-I157,N112,Medium,17849,Medical emergency;CPR,16499,1245
-I158,N34,Medium,17826,Fire suppression,16517,923
-I159,N143,Medium,17563,First aid,16574,545
-I160,N85,Medium,18435,First aid,16708,366
-I161,N27,Medium,17517,First aid;Rescue,16773,2197
-I162,N81,High,17817,Medical emergency;CPR,16791,831
-I163,N75,High,17419,Security,16823,1024
-I164,N58,Low,18462,Traffic control;Evacuation,16853,1313
-I165,N88,Low,18543,Traffic control;Evacuation,16965,1103
-I166,N62,Low,18792,Medical emergency;CPR,16967,1206
-I167,N47,High,17701,Rescue,16993,1158
-I168,N12,High,17806,Traffic control,17032,594
-I169,N28,Critical,17606,Traffic control;Evacuation,17069,1160
-I170,N28,High,17600,Medical emergency,17075,951
-I171,N83,High,18107,Medical emergency,17303,1080
-I172,N30,High,17871,Traffic control,17383,617
-I173,N144,High,18260,Medical emergency;CPR,17609,1189
-I174,N44,Medium,19454,Traffic control,17710,956
-I175,N3,Low,19588,Pumping operations;Rescue,17796,1866
-I176,F2,High,18715,Medical emergency,17804,723
-I177,N24,Critical,18332,Security;First aid,17841,611
-I178,N59,Low,20179,Security,17866,696
-I179,N44,Medium,19510,Traffic control,17892,424
-I180,N98,Critical,18259,First aid,17997,434
-I181,N13,Medium,19011,Security,18052,799
-I182,N115,High,18719,First aid,18207,857
-I183,N57,High,18741,Traffic control,18240,685
-I184,N58,High,19111,Security,18323,1136
-I185,N46,Medium,19514,First aid,18533,597
-I186,N91,Medium,20471,Rescue,18740,750
-I187,N75,Medium,20320,Law enforcement,18779,1103
-I188,N28,Medium,20516,Traffic control;Evacuation,18811,863
-I189,N29,Low,21511,Traffic control;Evacuation,18820,958
-I190,N58,Low,20652,Security,18995,1122
-I191,P3,Medium,20258,Security,19078,709
-I192,N141,Low,21325,First aid,19144,512
-I193,N45,Low,21004,Security,19194,1105
-I194,N82,High,20229,Life support,19240,1152
-I195,N35,Medium,20741,Fire suppression,19706,1008
-I196,N31,Medium,21373,Fire suppression,20122,932
-I197,N112,Medium,21831,First aid,20147,807
-I198,N28,High,21314,Security,20283,803
-I199,N97,High,21024,First aid;Rescue,20311,1579
-I200,N29,Low,22947,Traffic control,20387,735
-I201,N59,Medium,21699,Traffic control;Evacuation,20639,1190
-I202,N1,Medium,21873,Rescue,20671,1049
-I203,N129,High,21402,First aid,20795,511
-I204,N59,Low,23691,Security,21079,882
-I205,N74,Medium,22925,Traffic control;Evacuation,21423,805
-I206,N26,Low,24247,Security,21708,655
-I207,N75,Low,23402,Law enforcement,21813,1049
-I208,N13,Medium,22990,Traffic control,21967,691
-I209,N30,Low,24267,Medical emergency,21983,712
-I210,P1,Medium,23453,Medical emergency,22062,653
-I211,N15,Low,24780,Life support,22093,1461
-I212,H2,Critical,22397,Medical emergency;Rescue,22094,1104
-I213,N107,High,23145,Medical emergency,22157,872
-I214,N52,High,22872,Medical emergency;CPR,22169,1241
-I215,N126,Medium,22971,First aid;Rescue,22224,2003
-I216,N95,Medium,23217,Medical emergency,22282,825
-I217,N11,Critical,22798,Life support,22307,1191
-I218,N36,High,23042,Medical emergency;CPR,22483,1165
-I219,N8,Low,25041,Security;First aid,22703,949
-I220,N85,Critical,23149,Medical emergency;Rescue,22721,1341
-I221,N69,High,23432,First aid,22732,541
-I222,N21,Low,24479,Medical emergency,22775,1142
-I223,N66,High,23396,Medical emergency,22848,666
-I224,N39,High,23744,Life support,23027,1179
-I225,P2,Low,25783,Traffic control,23580,641
-I226,N54,Medium,25642,Traffic control,23882,510
-I227,N69,Medium,25481,First aid,23968,684
-I228,H2,High,24660,Medical emergency;CPR,24081,1129
-I229,H2,Low,26782,Security,24135,1197
-I230,N54,Low,27063,Life support,24376,1419
-I231,N54,Medium,26331,Life support,24567,986
-I232,N22,High,25656,Life support,24618,907
-I233,H2,Low,27430,Life support,24778,1065
-I234,N6,Critical,25177,Medical emergency;Rescue,24778,1328
-I235,N9,High,25540,Medical emergency;CPR,24945,824
-I236,N77,Medium,26691,Fire suppression;Rescue,25093,1098
-I237,N93,Critical,25453,Rescue;Evacuation,25152,1010
-I238,N78,Critical,25531,Pumping operations;Rescue,25171,1860
-I239,N40,Critical,25544,Medical emergency;CPR,25187,1221
-I240,N70,Medium,27066,Medical emergency,25396,886
-I241,N38,Medium,26798,Medical emergency;CPR,25484,986
-I242,P2,Low,28210,Medical emergency,25593,781
-I243,N55,Medium,27177,Law enforcement,25642,1078
-I244,N107,Medium,27044,Fire suppression,25714,1530
-I245,N25,Low,28251,Life support,25753,1474
-I246,N7,Medium,27555,First aid,25780,857
-I247,P2,Medium,27534,Law enforcement,25795,642
-I248,N55,High,26548,Medical emergency,25913,921
-I249,N79,Medium,26958,Rescue;Evacuation,26025,1245
-I250,N7,High,27267,Medical emergency,26302,762
-I251,H2,High,27028,Medical emergency,26333,1078
-I252,N21,High,27224,Traffic control;Evacuation,26456,967
-I253,N44,High,26985,Medical emergency,26468,920
-I254,N69,Medium,28285,Life support,26539,973
-I255,N22,High,27381,First aid,26549,691
-I256,N69,High,27132,Medical emergency,26569,998
-I257,N8,Medium,28341,Medical emergency,26718,943
-I258,N67,Critical,27389,Medical emergency;CPR,27070,1299
-I259,N94,High,27917,Pumping operations;Rescue,27085,1838
-I260,N69,Critical,27462,Medical emergency;CPR,27139,1001
-I261,N23,Medium,28443,Medical emergency;CPR,27256,1145
-I262,N51,High,28034,Medical emergency,27385,1019
-I263,N23,Medium,29201,Medical emergency,27515,760
-I264,N54,Medium,28787,Medical emergency,27570,746
-I265,N126,Medium,28417,First aid;Rescue,27738,1711
-I266,N54,Critical,28281,Medical emergency,27937,635
-I267,N23,High,29042,First aid,28077,390
-I268,N23,Low,30247,Medical emergency,28218,1090
-I269,N22,Low,30538,Medical emergency,28405,1007
-I270,N24,Medium,29620,Law enforcement,28469,780
-I271,P2,High,29363,First aid;Rescue,28706,1964
-I272,H2,Low,31077,Medical emergency;CPR,28718,1075
-I273,N132,High,30182,First aid;Rescue,29185,1458
-I274,N116,Medium,30308,First aid,29264,895
-I275,N87,Medium,31034,First aid,29303,649
-I276,N97,Critical,29793,Rescue,29318,911
-I277,N86,Critical,29870,First aid;Rescue,29527,1678
-I278,N145,High,30096,Fire suppression,29529,1532
-I279,N80,Low,32036,First aid,29633,897
-I280,N96,Medium,31040,Rescue,29806,653
-I281,N136,Low,32148,Medical emergency,29818,1045
-I282,F2,High,30710,Rescue,30011,617
-I283,N148,High,30720,First aid,30051,600
-I284,N66,Critical,30744,Fire suppression;Rescue,30371,1481
-I285,N69,High,31218,Rescue;Evacuation,30397,1092
-I286,N18,Critical,30915,Security,30638,1185
-I287,N103,Medium,32239,Medical emergency;CPR,30751,1235
-I288,N84,High,31459,Rescue;Evacuation,30943,1427
-I289,N135,Critical,31322,First aid;Rescue,30980,1256
-I290,N97,Medium,32632,Rescue;Evacuation,31000,1140
-I291,N143,Critical,31328,Rescue;Evacuation,31033,1241
-I292,N61,Low,33063,Traffic control,31250,885
-I293,N135,Low,33059,Medical emergency;CPR,31380,885
-I294,N96,High,31936,Pumping operations;Rescue,31419,1508
-I295,N130,High,32466,Rescue,31471,761
-I296,N130,High,32530,Pumping operations;Rescue,31690,2014
-I297,N82,Medium,33104,Rescue,31728,810
-I298,N105,Medium,32944,Life support,31772,1265
-I299,N96,Medium,33455,Rescue,31918,636
-I300,N126,Medium,33395,Rescue,32000,604
-I301,N87,High,32629,Medical emergency,32024,1176
-I302,N142,Medium,33218,Rescue,32150,1161
-I303,N53,Critical,32743,First aid;Rescue,32218,1757
-I304,N112,Medium,34038,Rescue;Evacuation,32292,1234
-I305,N103,Low,34287,First aid,32319,797
-I306,N126,High,33075,Fire suppression,32322,1658
-I307,N86,Low,34808,Life support,32418,971
-I308,N111,Medium,34221,Fire suppression;Rescue,32504,1481
-I309,N84,Low,34560,Rescue;Evacuation,32592,1092
-I310,N65,Medium,34175,Security,32653,979
-I311,N114,High,33504,Rescue,32765,774
-I312,N119,Medium,34111,First aid,32859,368
-I313,N87,High,33733,First aid,33017,503
-I314,N141,Medium,33703,First aid;Rescue,33023,1642
-I315,N126,High,33674,Rescue;Evacuation,33041,1351
-I316,N22,High,34006,First aid,33083,780
-I317,N128,Medium,34144,Pumping operations;Rescue,33193,1739
-I318,N100,Medium,34307,Rescue,33205,808
-I319,N114,Critical,33831,Fire suppression,33233,1507
-I320,N81,Critical,33672,Pumping operations;Rescue,33245,1670
-I321,N135,High,34004,First aid,33270,512
-I322,N145,Low,35170,Rescue,33377,866
-I323,N102,High,34203,Medical emergency,33433,723
-I324,N145,High,34608,Fire suppression,33620,1346
-I325,N143,Critical,34239,Rescue;Evacuation,33751,1009
-I326,N81,Medium,35732,Fire suppression;Rescue,34007,1095
-I327,N5,Medium,35268,Security,34081,764
-I328,N60,Medium,35799,Fire suppression,34542,1131
-I329,N114,Low,36544,Fire suppression,34865,1424
-I330,N148,Medium,36241,Medical emergency,35087,840
-I331,N141,Low,36808,Fire suppression,35099,1409
-I332,N145,High,36649,Fire suppression;Rescue,35894,914
-I333,N150,Low,38053,Medical emergency;Rescue,36030,1206
-I334,N115,High,36770,Rescue,36164,736
-I335,N44,High,36900,Pumping operations;Rescue,36215,1270
-I336,N104,Medium,37319,First aid,36251,514
-I337,N101,Medium,37647,Fire suppression,36264,946
-I338,N91,High,37219,Law enforcement,36583,729
-I339,N106,Medium,38651,Law enforcement,36867,1160
-I340,N140,Medium,37934,Traffic control;Evacuation,37030,1241
-I341,N72,High,37912,First aid,37146,793
-I342,N122,High,38257,Traffic control;Evacuation,37472,777
-I343,N123,Medium,39049,Traffic control,37577,508
-I344,N31,High,38500,Traffic control,37642,755
-I345,H2,Medium,38867,Law enforcement,37758,1132
-I346,N93,Medium,39236,Traffic control,37812,566
-I347,N58,Medium,38835,Medical emergency;CPR,37851,1170
-I348,N56,Medium,39509,Rescue,37874,798
-I349,N60,High,38948,First aid,37904,723
-I350,N45,Critical,38529,First aid;Rescue,37972,1952
-I351,P3,Medium,39327,Fire suppression,38022,1598
-I352,N148,High,38629,Pumping operations;Rescue,38129,1400
-I353,N15,Medium,39116,First aid;Rescue,38422,2131
-I354,N150,Low,39968,Pumping operations;Rescue,38460,1872
-I355,N80,High,39079,Traffic control;Evacuation,38476,968
-I356,N122,High,39524,Traffic control,38760,862
-I357,N134,High,39649,Traffic control,38791,747
-I358,N137,Critical,39186,Law enforcement,38803,1103
-I359,N95,Medium,39847,Law enforcement,38875,658
-I360,N74,Medium,40249,First aid,39017,495
-I361,N137,Low,41700,Law enforcement,39052,825
-I362,N56,Critical,39633,Security;First aid,39104,833
-I363,N45,Medium,40224,Medical emergency,39238,682
-I364,N71,Medium,40588,Security;First aid,39270,690
-I365,N56,Low,41748,First aid,39293,486
-I366,N112,Medium,40516,Rescue;Evacuation,39319,1168
-I367,N93,Medium,40976,Law enforcement,39372,1130
-I368,N90,High,40054,Fire suppression;Rescue,39397,1035
-I369,N79,High,40329,Traffic control,39457,442
-I370,N19,Low,41563,Security,39653,714
-I371,N35,Medium,41237,Life support,39881,1351
-I372,N75,Low,42122,First aid,39903,452
-I373,N17,Medium,41224,Fire suppression,40136,1687
-I374,N24,Low,42634,Security,40174,1093
-I375,N80,Medium,41808,Traffic control;Evacuation,40237,1315
-I376,N44,Medium,41264,Medical emergency;Rescue,40298,1465
-I377,N76,Medium,42029,Traffic control,40301,547
-I378,N137,High,41379,Traffic control;Evacuation,40348,967
-I379,N140,High,41100,Security,40412,983
-I380,H3,Medium,41668,Rescue,40486,744
-I381,N143,Critical,41402,Law enforcement,40821,827
-I382,N150,Medium,42793,First aid,41169,572
-I383,N91,Medium,42459,Traffic control,41185,815
-I384,N122,Low,43312,Traffic control;Evacuation,41241,847
-I385,N13,Medium,42829,Life support,41259,1265
-I386,N72,High,42370,First aid,41337,405
-I387,N79,High,42447,Traffic control;Evacuation,41652,847
-I388,H2,Low,44304,Traffic control,42039,605
-I389,N138,Low,44626,Traffic control,42159,843
+I1,N150,Medium,1585,First aid;Rescue,2,1378
+I2,N77,Low,2358,First aid,188,811
+I3,F2,Low,2417,Traffic control,404,846
+I4,N106,Medium,1397,Medical emergency;CPR,497,911
+I5,N112,Medium,1294,First aid;Rescue,663,1731
+I6,N91,High,1517,Medical emergency;CPR,677,1107
+I7,N79,Critical,1431,Medical emergency,882,648
+I8,N76,Medium,2810,Life support,1072,1458
+I9,N115,Critical,1609,Medical emergency;Rescue,1243,1061
+I10,N17,Medium,3426,Fire suppression,1732,1055
+I11,N126,Medium,3357,First aid,1737,734
+I12,N144,Medium,3382,Law enforcement,1889,684
+I13,N123,Medium,3962,Medical emergency,2197,1080
+I14,N122,High,2900,Life support,2315,1401
+I15,N24,Critical,3071,Medical emergency;CPR,2507,728
+I16,N140,Medium,3902,Medical emergency,2969,1136
+I17,N138,Low,5143,Medical emergency;Rescue,3202,1018
+I18,N106,Critical,3775,Medical emergency,3350,847
+I19,N95,Critical,3919,Medical emergency;CPR,3357,1149
+I20,N80,Critical,3860,Medical emergency;CPR,3462,844
+I21,N109,Medium,4573,First aid,3548,893
+I22,N21,High,4296,Fire suppression,3677,1043
+I23,N78,Low,6413,Medical emergency;CPR,3902,1095
+I24,N39,Medium,5229,Rescue;Evacuation,3989,1261
+I25,N79,Low,6494,Life support,4169,1174
+I26,N6,Critical,4536,Rescue;Evacuation,4200,1491
+I27,N78,Medium,5272,Medical emergency,4220,1106
+I28,N133,Critical,4762,Medical emergency,4320,1120
+I29,N106,Critical,4790,Medical emergency,4323,784
+I30,N125,Medium,5361,Medical emergency,4405,687
+I31,N76,Low,6580,Medical emergency,4410,1128
+I32,N106,Low,6863,Medical emergency,4412,639
+I33,N121,High,5360,Medical emergency,4456,637
+I34,N93,Low,6433,Life support,4490,1095
+I35,N139,Medium,5730,Life support,4572,1486
+I36,N80,High,5187,Life support,4600,919
+I37,N106,High,5227,Security,4645,1075
+I38,N139,High,5446,Security;First aid,4733,853
+I39,N77,Low,7341,Medical emergency,4830,949
+I40,N121,Critical,5319,Medical emergency;Rescue,4857,1019
+I41,N92,Low,7204,Medical emergency;CPR,5015,880
+I42,N114,Medium,6246,Traffic control;Evacuation,5066,857
+I43,N123,High,5911,Life support,5113,1212
+I44,N36,Medium,6387,Rescue,5232,886
+I45,N109,Low,6876,Medical emergency;Rescue,5263,973
+I46,N110,High,6261,Medical emergency;Rescue,5342,1001
+I47,N145,High,6179,Security,5369,826
+I48,N124,Low,7859,Medical emergency,5375,1173
+I49,N94,High,6187,Medical emergency;CPR,5499,976
+I50,N141,Medium,6969,Security,5501,657
+I51,N140,Medium,7050,Medical emergency,5526,805
+I52,N122,High,6190,Medical emergency,5537,961
+I53,N139,Medium,6829,First aid,5543,411
+I54,N79,Low,7336,Medical emergency,5812,1158
+I55,N97,Medium,6453,First aid;Rescue,5880,2079
+I56,N95,Low,8217,Medical emergency,5901,1097
+I57,N123,Low,8033,Medical emergency,5907,676
+I58,N109,Medium,7445,Medical emergency,5918,850
+I59,N70,Low,8107,Rescue,5957,1029
+I60,N78,Medium,7489,First aid,5960,482
+I61,N92,Low,8182,Security;First aid,6143,541
+I62,N74,High,7371,Medical emergency,6481,1054
+I63,N140,Medium,7612,First aid,6563,860
+I64,N140,High,7342,Medical emergency,6793,1107
+I65,N125,Medium,8121,Medical emergency,6813,1105
+I66,N116,Low,9140,Medical emergency,6983,764
+I67,N26,Medium,8929,Fire suppression;Rescue,7245,1268
+I68,N15,Critical,7762,Rescue;Evacuation,7264,1033
+I69,N119,Low,9970,Security,7622,1019
+I70,N28,High,8522,Rescue,7847,1006
+I71,N27,Low,10427,Rescue;Evacuation,7877,1179
+I72,N15,Medium,9304,Rescue,7879,1055
+I73,N27,Low,9678,Rescue,8120,1103
+I74,N27,High,9180,Rescue,8213,826
+I75,N61,Medium,9626,First aid;Rescue,8282,1429
+I76,N29,Medium,9929,Fire suppression,8297,1116
+I77,F3,High,8869,Rescue;Evacuation,8297,1316
+I78,N20,Medium,9658,First aid,8330,800
+I79,N57,Low,11148,Rescue,8511,1059
+I80,N86,Medium,10078,First aid,8823,822
+I81,N74,High,9633,Pumping operations;Rescue,8890,1679
+I82,N45,Medium,10429,Pumping operations;Rescue,8929,1588
+I83,N57,High,10006,Fire suppression;Rescue,9270,1705
+I84,N18,Low,11636,First aid,9455,855
+I85,N133,Critical,9785,Traffic control;Evacuation,9509,869
+I86,N149,Low,11824,Traffic control,10140,509
+I87,N44,Medium,11930,Rescue,10169,614
+I88,N50,Low,11875,First aid;Rescue,10191,1979
+I89,N28,High,11119,Fire suppression;Rescue,10366,1561
+I90,N56,Medium,11704,Fire suppression,10490,942
+I91,N74,High,11215,Fire suppression,10513,1092
+I92,N100,Medium,12221,Fire suppression,10534,1080
+I93,N14,Medium,11924,Pumping operations;Rescue,10653,1815
+I94,N17,Low,12990,Medical emergency,10782,604
+I95,N42,Medium,11761,Pumping operations;Rescue,10814,1664
+I96,N133,Medium,12409,Security,10817,1033
+I97,N26,Medium,12031,Fire suppression,10856,1405
+I98,N41,Critical,11437,Pumping operations;Rescue,10928,1377
+I99,N72,Medium,12645,Rescue;Evacuation,10958,1043
+I100,N57,Critical,11429,Pumping operations;Rescue,11029,1651
+I101,N133,Medium,11995,Pumping operations;Rescue,11037,2001
+I102,N74,Low,13466,Rescue;Evacuation,11076,1110
+I103,N74,Low,13445,Rescue,11262,713
+I104,N28,Medium,11939,First aid;Rescue,11298,1791
+I105,N147,High,12283,Traffic control,11325,457
+I106,N58,Critical,12061,Rescue;Evacuation,11510,1478
+I107,N27,Critical,11906,Rescue,11659,847
+I108,P2,Critical,12215,Rescue;Evacuation,11685,1415
+I109,N75,Critical,12186,Medical emergency;Rescue,11718,1154
+I110,F3,High,12788,Rescue,11755,1092
+I111,N48,Low,13575,Medical emergency;CPR,11807,948
+I112,N72,High,12672,Pumping operations;Rescue,11942,1252
+I113,N17,Critical,12398,First aid;Rescue,11973,1292
+I114,N74,High,12837,Pumping operations;Rescue,11986,1566
+I115,N14,Critical,12419,Pumping operations;Rescue,11999,1481
+I116,N60,High,12601,Fire suppression,12051,1261
+I117,N3,Critical,12673,First aid;Rescue,12161,1706
+I118,N119,Medium,13883,Fire suppression,12161,1746
+I119,N12,High,12738,Rescue;Evacuation,12204,1462
+I120,N18,High,13170,First aid,12217,849
+I121,N56,High,13382,Rescue,12337,798
+I122,N46,Medium,13800,First aid,12424,518
+I123,N35,Critical,12696,First aid,12441,699
+I124,N12,Low,14740,Rescue,12459,806
+I125,N17,Medium,13918,Rescue,12997,700
+I126,N30,Medium,15377,Rescue,13652,695
+I127,N4,High,14743,First aid;Rescue,13959,1471
+I128,N14,Medium,15400,Fire suppression;Rescue,14172,946
+I129,N20,Medium,15872,Rescue,14392,929
+I130,N56,Medium,15994,Traffic control;Evacuation,14470,862
+I131,N62,Low,16175,Rescue,14548,714
+I132,N15,High,15330,Traffic control,14618,741
+I133,N114,Medium,15644,First aid,14706,403
+I134,N11,High,15755,Security,14848,1071
+I135,N2,High,15620,Rescue;Evacuation,14886,1094
+I136,N11,High,15761,Security,15053,984
+I137,N33,High,16058,Rescue;Evacuation,15071,1083
+I138,H1,Medium,16228,Fire suppression,15077,1325
+I139,N133,High,15913,Fire suppression,15135,1714
+I140,N60,Medium,16308,Traffic control;Evacuation,15165,1020
+I141,N12,Low,17188,Traffic control;Evacuation,15249,825
+I142,N15,Medium,16192,Traffic control,15254,442
+I143,N60,High,16284,Security,15314,603
+I144,N55,Critical,15819,Security,15509,738
+I145,N12,Low,17818,Traffic control,15636,662
+I146,N75,High,16419,Security,15696,759
+I147,F3,Medium,17352,Traffic control,15870,606
+I148,N2,High,16617,Rescue,15916,679
+I149,N45,Medium,17547,Traffic control;Evacuation,15950,877
+I150,N17,Low,18380,Rescue,16007,1052
+I151,N128,High,16649,Security;First aid,16027,816
+I152,F2,High,17140,First aid,16240,436
+I153,N85,Low,18973,Security;First aid,16351,888
+I154,N126,Medium,18047,Medical emergency,16363,1111
+I155,N96,Medium,17906,First aid,16418,381
+I156,N11,Critical,17038,Traffic control;Evacuation,16532,1027
+I157,N115,Medium,17628,First aid,16638,625
+I158,N74,Critical,17122,Traffic control,16783,741
+I159,N16,Critical,17267,Rescue;Evacuation,16825,1154
+I160,N45,Medium,17937,Traffic control;Evacuation,16840,1304
+I161,N45,Medium,17526,First aid;Rescue,16933,1595
+I162,N144,Critical,17450,First aid,16950,563
+I163,N47,High,17547,Pumping operations;Rescue,17040,1440
+I164,N31,Medium,18710,Fire suppression,17179,1426
+I165,N99,High,18263,First aid,17409,580
+I166,N72,Critical,17853,Medical emergency;Rescue,17446,1356
+I167,N47,Medium,18678,Traffic control,17484,705
+I168,N35,Medium,18847,Rescue,17638,816
+I169,N150,High,18266,First aid,17638,611
+I170,N11,Medium,18668,Security,17707,1106
+I171,N127,Medium,18910,First aid,17708,551
+I172,N121,Medium,18832,Security;First aid,17818,800
+I173,N28,Low,19777,Traffic control,17862,524
+I174,P3,Medium,18956,Security,18019,913
+I175,N56,Low,19626,Security,18068,911
+I176,N41,Critical,18396,Security,18138,787
+I177,N141,Medium,19454,Security;First aid,18185,577
+I178,N13,High,19075,Traffic control,18223,655
+I179,N72,Medium,20089,Traffic control,18456,861
+I180,P1,Medium,20079,Rescue,18575,995
+I181,N44,High,19531,Traffic control,18743,881
+I182,N14,High,19378,Traffic control,18751,883
+I183,N31,Medium,19716,Rescue,18765,611
+I184,N145,Medium,20268,Life support,18839,1320
+I185,N17,Critical,19202,First aid,18849,538
+I186,N93,Medium,20627,Law enforcement,19344,897
+I187,N12,Medium,21171,Traffic control,19387,778
+I188,N30,Medium,21007,Security,19669,1199
+I189,N29,High,20368,Traffic control;Evacuation,19760,1299
+I190,N141,Critical,20338,Security;First aid,19789,553
+I191,N51,Low,22761,Traffic control,20302,691
+I192,N5,Medium,21557,Rescue;Evacuation,20352,1129
+I193,N65,Medium,21729,Rescue,20501,652
+I194,F3,Low,23447,Traffic control,20763,778
+I195,N30,High,21649,Law enforcement,20875,642
+I196,N145,Low,23524,Security,20906,934
+I197,N130,Low,23932,Medical emergency,21304,774
+I198,N42,High,22048,Security,21320,662
+I199,N55,Medium,22701,Law enforcement,21366,1104
+I200,P3,Medium,22630,Law enforcement,21383,625
+I201,N52,High,22668,Medical emergency,21744,1105
+I202,N7,Critical,22044,Medical emergency,21765,1040
+I203,N52,Medium,23552,First aid;Rescue,21766,1762
+I204,N110,Medium,23033,Pumping operations;Rescue,21814,1478
+I205,N54,Medium,23705,Medical emergency,21909,785
+I206,N24,Low,24282,Medical emergency;CPR,21983,860
+I207,N69,Low,24761,First aid,22238,717
+I208,F2,Medium,22998,First aid;Rescue,22275,1941
+I209,N52,Low,23797,Medical emergency,22291,893
+I210,N40,Low,25208,First aid,22531,715
+I211,N36,Low,24295,Security;First aid,22711,956
+I212,N10,Critical,23062,Medical emergency,22761,1114
+I213,N23,Critical,23355,Life support,22782,1300
+I214,N97,Critical,23217,Medical emergency;Rescue,22787,1066
+I215,N66,High,23864,Medical emergency,22898,755
+I216,N52,Low,24910,First aid,23106,584
+I217,N24,Medium,24367,Life support,23263,1089
+I218,N53,High,24136,Traffic control,23556,840
+I219,N128,Low,25606,Life support,23558,1417
+I220,N140,High,24470,Law enforcement,23606,992
+I221,N21,Medium,25434,First aid,23721,570
+I222,N51,High,24779,First aid;Rescue,23734,1397
+I223,N9,Medium,25338,Life support,23741,1330
+I224,N116,High,24597,Fire suppression;Rescue,23817,1437
+I225,P2,Critical,24106,Medical emergency,23836,993
+I226,N23,Low,25778,Medical emergency,23900,1129
+I227,N66,Medium,25601,First aid,24028,887
+I228,N9,High,24810,Medical emergency;Rescue,24060,1007
+I229,N41,Low,25825,Medical emergency;CPR,24237,764
+I230,N10,Medium,25386,Security,24239,1003
+I231,N39,High,25188,Medical emergency;CPR,24286,766
+I232,N79,High,25105,Traffic control;Evacuation,24504,775
+I233,N36,Medium,26172,Medical emergency,24569,1152
+I234,N23,Medium,25962,Medical emergency,24600,1084
+I235,N77,High,25599,Pumping operations;Rescue,24643,1906
+I236,N10,Medium,26228,Medical emergency,24690,977
+I237,N29,Medium,25652,Medical emergency,24715,766
+I238,N121,Critical,25225,Rescue;Evacuation,24801,1101
+I239,N92,Critical,25734,Life support,25217,1493
+I240,N54,Medium,26779,Life support,25246,1409
+I241,P2,Medium,26567,Medical emergency;CPR,25390,984
+I242,N7,Medium,27218,Medical emergency,25526,1043
+I243,N67,Critical,26127,Medical emergency;CPR,25774,1135
+I244,N22,Medium,26771,Medical emergency,25779,1168
+I245,N10,High,26382,Medical emergency,25871,630
+I246,N53,High,26828,Medical emergency,25966,672
+I247,N55,Medium,27382,First aid;Rescue,25970,1872
+I248,N48,Low,28221,Medical emergency;Rescue,25980,964
+I249,N77,Low,27981,Rescue;Evacuation,26002,985
+I250,N7,Critical,26512,Life support,26088,1214
+I251,N24,Medium,27238,First aid;Rescue,26143,1434
+I252,N67,Low,28746,Life support,26240,1108
+I253,N53,Medium,27503,Medical emergency,26280,1197
+I254,N69,Medium,28092,Medical emergency,26426,966
+I255,N69,Medium,27382,Traffic control,26443,823
+I256,N83,High,27260,First aid,26460,761
+I257,N71,Low,28976,Life support,26578,1212
+I258,N52,High,27583,First aid,26590,495
+I259,N6,Medium,27984,Medical emergency;CPR,26628,1059
+I260,N21,Medium,28434,Medical emergency,26638,896
+I261,N52,Medium,27607,Medical emergency;Rescue,26664,972
+I262,N110,Critical,26994,Fire suppression,26683,1056
+I263,N70,Medium,28313,Medical emergency,26740,609
+I264,N40,High,27484,Medical emergency,26775,949
+I265,P2,Low,29504,Medical emergency,26918,845
+I266,N24,Medium,27932,Life support,26970,1350
+I267,N66,Critical,27406,Medical emergency,26971,1164
+I268,N24,Medium,28458,Law enforcement,26997,672
+I269,H2,High,27993,Medical emergency,27030,761
+I270,N147,Low,28928,Medical emergency,27094,632
+I271,N52,High,27700,Medical emergency;CPR,27103,1305
+I272,H2,Medium,28313,First aid,27220,826
+I273,N25,Medium,28683,Life support,27277,1081
+I274,N51,Critical,27874,Medical emergency;CPR,27542,1285
+I275,N115,Medium,28254,First aid;Rescue,27643,2269
+I276,N8,Low,29696,Medical emergency,27868,866
+I277,N25,Low,30292,Medical emergency;CPR,28379,894
+I278,N74,High,29417,Medical emergency,28676,1026
+I279,N120,High,29695,Life support,28805,1380
+I280,N105,Low,30772,First aid,28822,411
+I281,N81,Medium,30577,Rescue;Evacuation,28861,1490
+I282,N97,Critical,29415,Pumping operations;Rescue,28965,1703
+I283,N141,Critical,29422,Rescue,29027,791
+I284,N143,Critical,29508,Rescue,29099,942
+I285,N83,Critical,29656,Pumping operations;Rescue,29380,1769
+I286,N18,Medium,30455,Pumping operations;Rescue,29400,1394
+I287,N36,Medium,30662,Rescue,29416,723
+I288,N103,High,30354,First aid,29558,391
+I289,N129,High,30266,Pumping operations;Rescue,29627,1582
+I290,N96,High,30532,Fire suppression,29629,1526
+I291,N85,Medium,30817,Rescue;Evacuation,29671,1092
+I292,N112,Medium,30799,Fire suppression;Rescue,29729,1512
+I293,N129,Critical,30309,Rescue;Evacuation,29900,1142
+I294,N135,High,30958,First aid,29961,367
+I295,N135,High,30722,First aid,30150,525
+I296,N98,Medium,31497,Rescue,30219,973
+I297,N133,Medium,31765,Medical emergency;CPR,30287,951
+I298,N17,Medium,31728,Security,30328,1096
+I299,N84,High,31251,Pumping operations;Rescue,30389,1834
+I300,N127,Low,31986,Fire suppression;Rescue,30410,1775
+I301,N99,Medium,31816,Rescue,30478,995
+I302,N96,High,31227,Rescue;Evacuation,30545,1309
+I303,N64,High,31190,Traffic control,30623,420
+I304,N131,High,31285,Medical emergency;Rescue,30670,945
+I305,N145,Critical,31195,Fire suppression,30760,1217
+I306,N89,High,31771,Medical emergency,30901,806
+I307,N83,High,31861,Rescue,30918,673
+I308,N119,High,31834,First aid,31088,788
+I309,N2,High,31959,Fire suppression;Rescue,31270,1123
+I310,N143,Critical,31733,Pumping operations;Rescue,31313,1357
+I311,N115,Medium,32709,Rescue,31335,1121
+I312,N114,High,32023,Pumping operations;Rescue,31366,1723
+I313,N142,High,32346,Fire suppression;Rescue,31367,1569
+I314,N127,High,32222,Fire suppression,31380,1032
+I315,N82,High,32407,Pumping operations;Rescue,31494,1836
+I316,N141,High,32276,Fire suppression,31534,1653
+I317,N114,Low,33382,Fire suppression;Rescue,31582,1514
+I318,N128,Low,33302,Rescue,31611,863
+I319,N111,High,32607,Fire suppression;Rescue,31758,1308
+I320,N142,Critical,32393,Pumping operations;Rescue,31980,1237
+I321,N128,Medium,33733,Fire suppression,32101,925
+I322,N126,High,32970,Rescue,32133,848
+I323,N100,Medium,33778,Rescue,32138,945
+I324,N98,Low,34546,Fire suppression,32271,1648
+I325,N1,Low,34484,Traffic control;Evacuation,32368,918
+I326,N97,Low,34416,Rescue,32503,961
+I327,H3,Critical,32994,First aid;Rescue,32529,1957
+I328,N117,Low,35246,Rescue,32552,622
+I329,N115,Critical,32829,Pumping operations;Rescue,32580,1509
+I330,F3,Medium,34196,First aid;Rescue,32601,2038
+I331,N143,Low,34560,Fire suppression;Rescue,32660,1286
+I332,N117,Medium,34530,First aid;Rescue,32777,1822
+I333,N59,Medium,33491,First aid;Rescue,32865,2031
+I334,N81,High,33509,Rescue;Evacuation,32957,1381
+I335,P1,Medium,34577,Traffic control,32965,767
+I336,N83,High,33696,Pumping operations;Rescue,33013,1989
+I337,N89,High,33937,First aid,33184,414
+I338,N142,High,34059,Rescue;Evacuation,33269,1027
+I339,N120,Low,35049,Medical emergency,33285,1043
+I340,N119,High,33954,Medical emergency,33297,668
+I341,N12,Critical,34003,Medical emergency;Rescue,33570,1455
+I342,N126,Low,35959,Rescue;Evacuation,33704,1077
+I343,N88,Medium,35399,First aid;Rescue,33716,2012
+I344,N88,High,34226,Medical emergency;CPR,33719,1131
+I345,H3,High,34595,Medical emergency;CPR,33739,1116
+I346,N144,Medium,35112,Fire suppression,33777,1659
+I347,N130,Low,36433,Rescue,33789,699
+I348,N85,Medium,35243,Rescue,33851,638
+I349,N97,Medium,35328,Rescue;Evacuation,33852,993
+I350,N131,High,34374,First aid;Rescue,33852,1608
+I351,N88,High,34585,First aid,33880,812
+I352,N129,Medium,35487,Rescue,33901,1052
+I353,N128,High,34890,Rescue;Evacuation,33918,903
+I354,N111,Low,36296,Pumping operations;Rescue,33921,1352
+I355,N133,Medium,35147,Medical emergency,33946,993
+I356,N128,Low,36644,First aid,34074,399
+I357,F2,High,35518,Rescue;Evacuation,34688,1079
+I358,N1,High,35426,Fire suppression;Rescue,34744,1710
+I359,N132,Medium,36208,First aid,35043,395
+I360,N98,High,36082,Medical emergency;CPR,35126,994
+I361,N97,High,36066,Pumping operations;Rescue,35160,1758
+I362,N59,Medium,36613,Rescue,35375,821
+I363,N100,Critical,36037,Rescue,35598,1165
+I364,N97,Medium,37313,Pumping operations;Rescue,35615,1637
+I365,N74,Critical,36712,First aid,36268,519
+I366,N27,Low,38589,First aid,36287,468
+I367,N76,Medium,38286,Security,36502,606
+I368,N92,Medium,37773,Traffic control,36634,665
+I369,N124,Medium,38429,Traffic control,36780,728
+I370,N104,Medium,38458,Medical emergency;CPR,36796,777
+I371,N120,Medium,38827,Rescue,37088,820
+I372,N134,High,38018,Fire suppression;Rescue,37278,1506
+I373,N102,Medium,38834,Rescue,37327,665
+I374,N94,High,38185,Security,37380,1171
+I375,N12,Critical,37810,Security;First aid,37405,976
+I376,N93,Medium,39189,Security,37571,616
+I377,N125,Low,39245,Security,37617,761
+I378,N15,Medium,38724,Security;First aid,37648,800
+I379,N87,Medium,39029,Pumping operations;Rescue,37743,1781
+I380,N125,Low,39534,Traffic control;Evacuation,38009,909
+I381,N45,High,39131,First aid,38167,804
+I382,N122,Medium,39641,Security,38220,1096
+I383,N80,High,38987,Traffic control,38223,834
+I384,N11,Medium,38939,First aid;Rescue,38287,1847
+I385,N136,Medium,39715,Law enforcement,38408,1016
+I386,N106,Medium,39525,Traffic control,38509,849
+I387,F3,Low,41100,First aid,38565,775
+I388,N94,High,39248,Pumping operations;Rescue,38635,1566
+I389,N138,Medium,39889,Traffic control,38678,893
+I390,N57,Critical,39120,Medical emergency;Rescue,38779,1261
+I391,N66,Medium,39782,First aid,38788,834
+I392,N149,High,39314,Traffic control,38832,504
+I393,N45,Low,41066,First aid,38897,633
+I394,N122,Low,41074,Traffic control,38910,714
+I395,N93,Medium,40212,Traffic control,38922,529
+I396,N57,Medium,40194,First aid,38967,573
+I397,N110,Medium,40042,Traffic control,39056,460
+I398,F1,High,39940,Traffic control,39353,912
+I399,N120,High,40363,Fire suppression,39429,1230
+I400,N91,Medium,40873,Security,39438,954
+I401,N77,Critical,40004,Traffic control;Evacuation,39533,1288
+I402,N28,Medium,40539,Life support,39554,1102
+I403,N77,Low,41208,Security,39701,953
+I404,N72,High,40787,Security;First aid,39750,1046
+I405,N11,High,40652,Life support,39755,962
+I406,N45,High,40710,Traffic control,39884,876
+I407,N57,High,40631,First aid,40135,415
+I408,N116,Critical,40804,Rescue;Evacuation,40226,929
+I409,N85,Medium,41487,Law enforcement,40396,1097
+I410,F1,Low,42130,Security,40409,892
+I411,N117,High,41221,Fire suppression,40410,1709
+I412,N27,Low,42166,First aid,40531,439
+I413,N110,High,41566,Security,40570,609
+I414,N93,Medium,41991,Traffic control;Evacuation,40749,1080
+I415,N57,Low,42771,Medical emergency,40807,838
+I416,N110,Critical,41280,Traffic control;Evacuation,40854,964
+I417,N10,Medium,42106,Security,40951,851
+I418,N28,High,41873,First aid,41168,803
+I419,N79,Medium,42348,Traffic control,41275,548
+I420,N115,Medium,43131,Traffic control;Evacuation,41473,1010
+I421,N136,Critical,42241,Law enforcement,41904,1183
+I422,N115,Critical,42275,Traffic control;Evacuation,41918,997
+I423,F1,Low,44830,Traffic control,42328,696
+I424,N88,Medium,44369,Rescue,42739,1050
+I425,N136,Medium,44674,Traffic control,42877,567
+I426,N140,High,43890,First aid,43135,570
+I427,N92,Medium,44478,Law enforcement,43174,1002

@@ -172,17 +172,35 @@ void Emulator::handle_prepositioning(int current_time) {
 
         if (responder.availability == AvailabilityStatus::AVAILABLE) {
             const std::string prev_loc = responder.start_location;
-            const std::string target = q_learner.choose_action(responder, current_time, *city, pending, recent_incident_locations);
+            const std::string target = q_learner.choose_action(
+                responder, current_time, *city, pending, recent_incident_locations);
 
-            if (target != prev_loc) {
+            if (target == prev_loc) {
+                const double end_reward = calculate_end_reward(responder, pending, current_time);
+                std::cout << "End reward for responder " << responder.responder_id << ": "
+                        << end_reward << std::endl;
+                q_learner.update(
+                    responder,
+                    pending,
+                    end_reward,
+                    responder.start_location,
+                    current_time,
+                    *city,
+                    recent_incident_locations,
+                    false);
+            } else {
                 const double move_time = shortest_travel_time(*city, prev_loc, target);
-                if (std::isfinite(move_time) && move_time >= 0.0 && responder.able_to_respond(move_time, current_time)) {
+                if (std::isfinite(move_time) && move_time >= 0.0 &&
+                    responder.able_to_respond(move_time, current_time)) {
                     responder.move_to(target);
                     const int busy_ticks = static_cast<int>(move_time);
                     if (busy_ticks > 0) {
                         responder.availability = AvailabilityStatus::BUSY;
                         responder.time_until_available = busy_ticks;
                     }
+                } else {
+                    pending.active = false;
+                    pending.reward_acc = 0.0;
                 }
             }
         }
@@ -235,7 +253,7 @@ bool Emulator::find_responder_for_incident(Incident& incident, std::vector<Respo
                 incident.required_capabilities.begin(),
                 incident.required_capabilities.end(),
                 [&](const auto& cap) {
-                    return responder.has_capability(cap); // adjust to your Responder method/member
+                    return std::find(responder.capabilities.begin(), responder.capabilities.end(), cap) != responder.capabilities.end();
                 });
             if (!has_capability) {
                 continue;
@@ -428,7 +446,12 @@ bool Emulator::check_end_conditions() const {
     bool any_busy = false;
 
     for (const auto& responder : responders) {
-        if (responder.availability == AvailabilityStatus::BUSY) {
+        bool is_wandering = false;
+        auto pending_it = pending_transitions.find(responder.responder_id);
+        if (pending_it != pending_transitions.end()) {
+            is_wandering = pending_it->second.active;
+        }
+        if (responder.availability == AvailabilityStatus::BUSY && !is_wandering) {
             any_busy = true;
             break;
         }
