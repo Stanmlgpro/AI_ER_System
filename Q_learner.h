@@ -2,6 +2,7 @@
 
 #include <string>
 #include <vector>
+#include <deque>
 
 struct CityGraph;
 struct Responder;
@@ -17,17 +18,19 @@ struct PendingTransition {
 
 class Q_learner {
 public:
+    Q_learner() = default;
     Q_learner(
         std::vector<std::string> candidate_nodes,
-        double alpha = 0.05,
+        double alpha = 0.2,
         double gamma = 0.9,
         double epsilon = 0.2);
 
     std::vector<double> features_for(
-        const Responder& responder,
-        const std::string& candidate_node,
-        int current_time,
-        const CityGraph& city) const;
+    const Responder& responder,
+    const std::string& candidate_node,
+    int current_time,
+    const CityGraph& city,
+    std::deque<std::string>& recent_incident_locations) const;
 
     double q_value(const std::vector<double>& features) const;
 
@@ -36,7 +39,8 @@ public:
         Responder& responder,
         int current_time,
         const CityGraph& city,
-        PendingTransition& pending);
+        PendingTransition& pending,
+        std::deque<std::string>& recent_incident_locations);
 
     // Accumulates shaping/outcome reward onto a pending transition
     void add_reward(PendingTransition& pending, double reward);
@@ -51,6 +55,7 @@ public:
         const std::string& next_location,
         int next_time,
         const CityGraph& city,
+        std::deque<std::string>& recent_incident_locations,
         bool terminal = false);
 
     const std::vector<double>& weights() const { return weights_; }
@@ -58,7 +63,7 @@ public:
 
 private:
     std::vector<std::string> candidate_nodes_;
-    std::vector<double> weights_{0.0, 0.0, 0.0};
+    std::vector<double> weights_{0.0, 0.0, 0.0, 0.0};
     double alpha_;
     double gamma_;
     double epsilon_;

@@ -4,6 +4,7 @@
 #include <cmath>
 #include <cstdlib>
 #include <limits>
+#include <iostream>
 
 // Adjust these two includes to match your project's exact header names
 #include "city_graph.h"
@@ -52,13 +53,15 @@ Q_learner::Q_learner(
     : candidate_nodes_(std::move(candidate_nodes)),
       alpha_(alpha),
       gamma_(gamma),
-      epsilon_(epsilon) {}
+      epsilon_(epsilon),
+      weights_(4, 0.0) {}
 
 std::vector<double> Q_learner::features_for(
     const Responder& responder,
     const std::string& candidate_node,
     int current_time,
-    const CityGraph& city) const {
+    const CityGraph& city,
+    std::deque<std::string>& recent_incident_locations) const {
     double f_stay = (candidate_node == responder.start_location) ? 1.0 : 0.0;
 
     double travel = shortest_travel_time(city, responder.start_location, candidate_node);
@@ -70,7 +73,27 @@ std::vector<double> Q_learner::features_for(
         f_degree = static_cast<double>(adj_it->second.size()) / 10.0;
     }
 
-    return {f_stay, f_inv_travel, f_degree};
+    double f_recent_proximity = 0.0;
+    if (!recent_incident_locations.empty()) {
+        double prox_sum = 0.0;
+        size_t count = 0;
+        for (const auto& inc_loc : recent_incident_locations) {
+            if (city.adj_list.find(inc_loc) == city.adj_list.end() &&
+                city.nodes.find(inc_loc) == city.nodes.end()) {
+                continue;
+            }
+            double d_inc = shortest_travel_time(city, candidate_node, inc_loc);
+            if (std::isfinite(d_inc)) {
+                prox_sum += 1.0 / (1.0 + d_inc);
+                ++count;
+            }
+        }
+        if (count > 0) {
+            f_recent_proximity = prox_sum / static_cast<double>(count);
+        }
+    }
+
+    return {f_stay, f_inv_travel, f_degree, f_recent_proximity};
 }
 
 double Q_learner::q_value(const std::vector<double>& features) const {
@@ -86,7 +109,8 @@ std::string Q_learner::choose_action(
     Responder& responder,
     int current_time,
     const CityGraph& city,
-    PendingTransition& pending) {
+    PendingTransition& pending,
+    std::deque<std::string>& recent_incident_locations) {
     std::vector<std::string> valid_nodes;
     valid_nodes.reserve(candidate_nodes_.size());
     for (const auto& node_id : candidate_nodes_) {
@@ -101,34 +125,56 @@ std::string Q_learner::choose_action(
     const bool explore =
         (static_cast<double>(std::rand()) / static_cast<double>(RAND_MAX)) < epsilon_;
 
-    std::string chosen_node = valid_nodes.front();
+    std::string chosen_node = responder.start_location;
     std::vector<double> chosen_features;
     double best_q = -std::numeric_limits<double>::infinity();
 
     if (explore) {
         chosen_node = valid_nodes[std::rand() % valid_nodes.size()];
-        chosen_features = features_for(responder, chosen_node, current_time, city);
+        chosen_features = features_for(responder, chosen_node, current_time, city, recent_incident_locations);
         best_q = q_value(chosen_features);
     } else {
+        constexpr double kTieEps = 1e-9;
+        bool has_best = false;
+
+        // Evaluate current location first so ties default to staying put
+        if (city.adj_list.find(responder.start_location) != city.adj_list.end()) {
+            auto stay_feats = features_for(
+                responder, responder.start_location, current_time, city, recent_incident_locations);
+            best_q = q_value(stay_feats);
+            chosen_node = responder.start_location;
+            chosen_features = std::move(stay_feats);
+            has_best = true;
+        }
+
         for (const auto& cand : valid_nodes) {
-            auto feats = features_for(responder, cand, current_time, city);
+            if (cand == responder.start_location) {
+                continue;
+            }
+            auto feats = features_for(responder, cand, current_time, city, recent_incident_locations);
             double q_val = q_value(feats);
-            if (q_val > best_q) {
+
+            if (!has_best || q_val > best_q + kTieEps) {
                 best_q = q_val;
                 chosen_node = cand;
                 chosen_features = std::move(feats);
+                has_best = true;
             }
         }
     }
 
     const double move_penalty = (chosen_node != responder.start_location) ? -0.1 : 0.0;
 
-    pending.active = true;
     pending.start_location = responder.start_location;
     pending.chosen_location = chosen_node;
+    pending.active = (pending.start_location != pending.chosen_location);
     pending.features = std::move(chosen_features);
     pending.q_value = best_q;
     pending.reward_acc = move_penalty;
+
+    std::cout << "Responder " << responder.responder_id << " chose action to move from "
+              << responder.start_location << " to " << chosen_node
+              << " with Q-value: " << best_q << " and reward: " << move_penalty << std::endl;
 
     return chosen_node;
 }
@@ -146,6 +192,7 @@ void Q_learner::update(
     const std::string& next_location,
     int next_time,
     const CityGraph& city,
+    std::deque<std::string>& recent_incident_locations,
     bool terminal) {
     if (!pending.active) {
         return;
@@ -162,7 +209,7 @@ void Q_learner::update(
             if (city.adj_list.find(cand) == city.adj_list.end()) {
                 continue;
             }
-            auto next_feats = features_for(probe, cand, next_time, city);
+            auto next_feats = features_for(probe, cand, next_time, city, recent_incident_locations);
             double q_val = q_value(next_feats);
             if (!any_valid || q_val > max_next_q) {
                 max_next_q = q_val;
@@ -181,6 +228,7 @@ void Q_learner::update(
     const size_t n = std::min(weights_.size(), pending.features.size());
     for (size_t i = 0; i < n; ++i) {
         weights_[i] += alpha_ * diff * pending.features[i];
+        std::cout << "Updated weight[" << i << "] to " << weights_[i] << std::endl;
     }
 
     pending.active = false;

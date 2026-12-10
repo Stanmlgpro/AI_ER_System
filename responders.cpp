@@ -149,8 +149,7 @@ void Responder::update_availability(int current_time) {
     }
 }
 
-bool Responder::able_to_respond(double travel_time, double incident_time_required, int current_time) const {
-    double total_time_needed = travel_time + incident_time_required;
+bool Responder::able_to_respond(double total_time_needed, int current_time) const {
     double current_end_shift_time = 0;
     for (const auto& shift : shifts) {
         if (current_time >= shift.first && current_time <= shift.second) {
@@ -167,8 +166,4 @@ bool Responder::able_to_respond(double travel_time, double incident_time_require
 
 void Responder::move_to(const std::string& new_location) {
     start_location = new_location;
-}
-
-void Responder::update_location(int current_time, const CityGraph& city) {
-    // DL implementation placeholder: In a real scenario, this would use a trained model to predict the best location.
 }

@@ -19,9 +19,8 @@ struct Responder {
 
     void update_availability(int current_time);
 
-    bool able_to_respond(double travel_time, double incident_time_required, int current_time) const;
+    bool able_to_respond(double total_time_needed, int current_time) const;
 
-    void update_location(int current_time, const CityGraph& city);
 };
 
 std::vector<Responder> load_responders(const std::string& filepath, const std::string& shifts_filepath);
