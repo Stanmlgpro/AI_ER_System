@@ -11,7 +11,7 @@ Emulator::Emulator(Documentor& documentor, CityGraph* city_, const std::vector<I
     for (const auto& pair : city_->nodes) {
         candidate_nodes.push_back(pair.first);
     }
-    q_learner = Q_learner(candidate_nodes);
+    q_learner = Q_learner(candidate_nodes, false);
 }
 
 int get_priority_weight(IncidentPriorityLevel priority) {
@@ -157,8 +157,8 @@ void Emulator::handle_prepositioning(int current_time) {
         PendingTransition& pending = pending_transitions[responder.responder_id];
 
         if (pending.active && responder.availability == AvailabilityStatus::AVAILABLE) {
-            std::cout << "End reward for responder " << responder.responder_id << ": "
-                      << calculate_end_reward(responder, pending, current_time) << std::endl;
+            // std::cout << "End reward for responder " << responder.responder_id << ": "
+            //           << calculate_end_reward(responder, pending, current_time) << std::endl;
             q_learner.update(
                 responder,
                 pending,
@@ -177,8 +177,8 @@ void Emulator::handle_prepositioning(int current_time) {
 
             if (target == prev_loc) {
                 const double end_reward = calculate_end_reward(responder, pending, current_time);
-                std::cout << "End reward for responder " << responder.responder_id << ": "
-                        << end_reward << std::endl;
+                // std::cout << "End reward for responder " << responder.responder_id << ": "
+                //         << end_reward << std::endl;
                 q_learner.update(
                     responder,
                     pending,

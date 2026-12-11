@@ -1,6 +1,6 @@
 System statistics:
 
-* 274 incidents handled
+* 288 incidents handled
 * 30 responders used
-* Average response time: 351.766s
-* Deadlines met: 71.1688%
+* Average response time: 333.272s
+* Deadlines met: 68.5714%

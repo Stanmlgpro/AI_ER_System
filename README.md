@@ -1,5 +1,5 @@
 # AI Emergency Response Simulation System
-
+# (Assignment 1)
 A modular, time-stepped C++ simulation system designed to handle emergency response dispatch under dynamic city conditions. It incorporates Bayesian inference for physical road states and Hidden Markov Models (HMM) for real-time traffic volume forecasting, utilizing A* pathfinding to route emergency vehicles efficiently.
 
 ## Features
@@ -44,3 +44,29 @@ python3 tests.py
 Simulation results and dispatch plans are exported directly to the `Documentation/` directory:
 * `Documentation/plan.json`: Detailed timeline of responder assignments and routing paths.
 * `Documentation/statistics.txt`: Summary performance and execution statistics.
+
+# (Assignment 2)
+
+Most things stay true, this added a RL element to the moving of responders when they are not fixing an incident.
+Changes were made to the run command, and a train.py is included.
+
+## Usage
+
+Run the simulation for a specific scenario directory using the Python script:
+
+```bash
+python3 run.py Assignment_2_Emergency_Response/city Assignment_2_Emergency_Response/Scenarios/Scenario1/incidents.csv 1
+```
+
+This command automatically triggers `make` to build the project and runs the compiled binary with the specified scenario path.
+The last '1' indicates the usage of the DL element, a '0' turns this off.
+When including the DL model mutation can be turned of by constructing the Q_learner object on line 14 of emulator.cpp using a false bool instead of true
+
+The current frozen weights can be found in q_weights.txt
+please note that running the DL model with learning/mutation will override this file.
+
+Run the training using the Python script:
+
+```bash
+python3 train.py Assignment_2_Emergency_Response/city Assignment_2_Emergency_Response/Scenarios 1
+```

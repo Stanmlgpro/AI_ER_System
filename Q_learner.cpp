@@ -91,10 +91,12 @@ double shortest_travel_time(
 
 Q_learner::Q_learner(
     std::vector<std::string> candidate_nodes,
+    bool learning_enabled,
     double alpha,
     double gamma,
     double epsilon) 
     : candidate_nodes_(std::move(candidate_nodes)),
+      learning_enabled_(learning_enabled),
       alpha_(alpha),
       gamma_(gamma),
       epsilon_(epsilon) {
@@ -240,6 +242,11 @@ void Q_learner::update(
     std::deque<std::string>& recent_incident_locations,
     bool terminal) {
     if (!pending.active) {
+        return;
+    }
+    if (!learning_enabled_) {
+        pending.active = false;
+        pending.reward_acc = 0.0;
         return;
     }
 
