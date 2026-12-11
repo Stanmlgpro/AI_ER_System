@@ -70,3 +70,24 @@ Run the training using the Python script:
 ```bash
 python3 train.py Assignment_2_Emergency_Response/city Assignment_2_Emergency_Response/Scenarios 1
 ```
+
+Run the tests using the Python script:
+
+```bash
+python3 test2.py
+```
+
+## Output
+
+Simulation results and dispatch plans are exported directly to the `Documentation/` directory:
+* `Documentation/plan.json`: Detailed timeline of responder assignments and routing paths.
+* `Documentation/statistics.txt`: Summary performance and execution statistics.
+Weight output is exported to `q_weights.txt`
+
+## Seeding
+
+The scenarios were generated using:
+
+```bash
+python3 incident_generator.py --seed 69 --training 24 --output Scenarios --overwrite
+```
