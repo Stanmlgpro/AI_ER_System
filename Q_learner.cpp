@@ -219,9 +219,9 @@ std::string Q_learner::choose_action(
     pending.q_value = best_q;
     pending.reward_acc = move_penalty;
 
-    std::cout << "Responder " << responder.responder_id << " chose action to move from "
-              << responder.start_location << " to " << chosen_node
-              << " with Q-value: " << best_q << " and reward: " << move_penalty << std::endl;
+    // std::cout << "Responder " << responder.responder_id << " chose action to move from "
+    //           << responder.start_location << " to " << chosen_node
+    //           << " with Q-value: " << best_q << " and reward: " << move_penalty << std::endl;
 
     return chosen_node;
 }
@@ -280,7 +280,7 @@ void Q_learner::update(
     const size_t n = std::min(weights_.size(), pending.features.size());
     for (size_t i = 0; i < n; ++i) {
         weights_[i] += alpha_ * diff * pending.features[i];
-        std::cout << "Updated weight[" << i << "] to " << weights_[i] << std::endl;
+        // std::cout << "Updated weight[" << i << "] to " << weights_[i] << std::endl;
     }
     for (double& w : weights_) {
         w = std::max(0.0, w);
@@ -294,5 +294,5 @@ Q_learner::~Q_learner() {
     if (!save_weights("q_weights.txt")) {
         std::cerr << "Failed to save weights on destruction." << std::endl;
     }
-    std::cout << "Q_learner weights saved to q_weights.txt" << std::endl;
+    // std::cout << "Q_learner weights saved to q_weights.txt" << std::endl;
 }

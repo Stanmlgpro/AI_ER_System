@@ -60,7 +60,7 @@ void Emulator::handle_unresolved_incidents(int current_time) {
 
     for (auto it = unresolved_incidents.begin(); it != unresolved_incidents.end();) {
         if (current_time > it->deadline) {
-            std::cout << "Incident " << it->incident_id << " missed its deadline at time " << current_time << std::endl;
+            // std::cout << "Incident " << it->incident_id << " missed its deadline at time " << current_time << std::endl;
             it = unresolved_incidents.erase(it); // Remove from unresolved since it's too late
             continue;
         }
@@ -70,7 +70,7 @@ void Emulator::handle_unresolved_incidents(int current_time) {
         assigned = find_responder_for_incident(incident, available_now, current_time);
                   
         if (assigned) {
-            std::cout << "Incident " << incident.incident_id << " handled at time " << current_time << std::endl;
+            // std::cout << "Incident " << incident.incident_id << " handled at time " << current_time << std::endl;
             it = unresolved_incidents.erase(it); // Successfully handled and removed from queue
         } else {
             ++it; // Keep in unresolved to try again next tick
@@ -208,7 +208,7 @@ void Emulator::handle_prepositioning(int current_time) {
 }
 
 void Emulator::run_tick(int current_time) {
-    std::cout << "Running tick at time: " << current_time << std::endl;
+    // std::cout << "Running tick at time: " << current_time << std::endl;
     // 1. Move incidents whose timestamp has arrived into unresolved_incidents ONCE
     handle_new_incidents(current_time);
 
@@ -468,11 +468,11 @@ bool Emulator::check_end_conditions() const {
             available_responders.push_back(responder);
         }
     }
-    std::cout << "End conditions not met: "
-              << "All responders done: " << available_responders.size()
-              << ", Future incidents left: " << incidents.size()
-              << ", Unresolved incidents left: " << unresolved_incidents.size()
-              << std::endl;
+    // std::cout << "End conditions not met: "
+    //           << "All responders done: " << available_responders.size()
+    //           << ", Future incidents left: " << incidents.size()
+    //           << ", Unresolved incidents left: " << unresolved_incidents.size()
+    //           << std::endl;
 
     return false;
 }
